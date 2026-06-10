@@ -1,0 +1,19 @@
+{
+  "name": "SaleTrack — Sotuv Agentlari",
+  "short_name": "SaleTrack",
+  "description": "Sotuv agentlari uchun professional platforma",
+  "start_url": "/agent",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Xarita", "url": "/agent/map", "description": "Bugungi marshrut" },
+    { "name": "Katalog", "url": "/agent/catalog", "description": "Tovarlar katalogi" }
+  ]
+}

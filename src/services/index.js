@@ -1,0 +1,6 @@
+export { authService } from "./auth.service"
+export { storesService } from "./stores.service"
+export { productsService } from "./products.service"
+export { agentsService } from "./agents.service"
+export { debtService } from "./debt.service"
+export { salesService } from "./sales.service"
